@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 7 | 4 |
+| 8 | 4 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [brute force](#brute-force) (1)
 - [implementation](#implementation) (5)
-- [math](#math) (1)
+- [math](#math) (2)
 - [strings](#strings) (2)
 
 ---
@@ -40,6 +40,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [GNU C11](https://github.com/hammadshahzad369/CP-Solutions/blob/HEAD/4/A%20-%20Watermelon/solution.c) |
+| 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/hammadshahzad369/CP-Solutions/blob/HEAD/617/A%20-%20Elephant/solution.cpp) |
 
 ### strings
 
